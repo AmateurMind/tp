@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📰 News Analyzer</h1>
+            <p class="subtitle">AI-Powered Fake News Detection</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <form id="analyzerForm">
+                    <label for="newsText">Enter news article text:</label>
+                    <textarea 
+                        id="newsText" 
+                        name="newsText" 
+                        rows="12" 
+                        placeholder="Paste your news article here..."></textarea>
+                    <button type="submit" id="analyzeBtn">Analyze News</button>
+                </form>
+            </div>
+
+            <div id="results" class="results hidden">
+                <h2>Analysis Result</h2>
+                <div class="result-content">
+                    <div id="prediction" class="prediction"></div>
+                    <div id="confidence" class="confidence"></div>
+                </div>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <p>Analyzing...</p>
+            </div>
+
+            <div id="error" class="error hidden">
+                <p id="errorMessage"></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by BiLSTM Deep Learning Model</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
