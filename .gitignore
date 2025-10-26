@@ -73,4 +73,4 @@ checkpoints/
 runs/
 _data/
 data/
-
+BiLSTM_training.ipynb
