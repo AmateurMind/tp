@@ -1,5 +1,7 @@
 # News Analyzer - BiLSTM Fake News Detection
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AmateurMind&repo=news-analyzer-extention&color=blue" />
+</p>
 A web application that uses a BiLSTM deep learning model to classify news articles as real or fake.
 
 ## Features
